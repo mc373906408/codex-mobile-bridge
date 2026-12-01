@@ -2,6 +2,8 @@
 
 Status: implemented
 
+后续[普通启动登记独立修复](../bug-fix/2026-12-01-persistent-codex-launch-repair.md)复用现有分派器，不改 App 签名或安装流程；真实安装仍遵循本篇约束。
+
 ## Problem
 
 用户要求编译当前版本供自己的 Mac 使用。正常桌面构建要求持有正式发布私钥，因而在 ZCode 组件清单签名处停止；Apple 的 ad-hoc 签名已经成功，缺少的不是 Apple 开发者证书。
